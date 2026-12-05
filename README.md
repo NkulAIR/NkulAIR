@@ -1,7 +1,7 @@
 ![Nkululeko Tshaka, Software Engineer: Java, Python, Data Engineering](assets/nkulair_banner.png)
 
 ### Selected work
-- **[Creator Analytics Dashboard](https://github.com/NkulAIR/creator-analytics-dashboard)**: ELT pipeline that unifies YouTube, Twitch and Patreon data into PostgreSQL, with a Streamlit dashboard. [Demo](https://youtu.be/BU_csaYUBD0)
+- **[4Creators](https://github.com/NkulAIR/creator-analytics-dashboard)**:An ELT pipeline that unifies YouTube, Twitch and Patreon data into PostgreSQL, and displays the analytics through a Streamlit dashboard. Built for content-creators [Demo](https://youtu.be/BU_csaYUBD0)
 - **[TimelyShopper App](https://github.com/NkulAIR/Timely-Shopper)**
 - **[Nkuliverse](https://github.com/NkulAIR/Nkuliverse)**: my design work and portfolio.
 
