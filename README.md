@@ -2,7 +2,7 @@
 
 ### Selected work
 - **[Creator Analytics Dashboard](https://github.com/NkulAIR/creator-analytics-dashboard)**: ELT pipeline that unifies YouTube, Twitch and Patreon data into PostgreSQL, with a Streamlit dashboard. [Demo](https://youtu.be/BU_csaYUBD0)
-- **[TimelyShopper App](https://github.com/NkulAIR/Timely-Shopper)
+- **[TimelyShopper App](https://github.com/NkulAIR/Timely-Shopper)**
 - **[Nkuliverse](https://github.com/NkulAIR/Nkuliverse)**: my design work and portfolio.
 
 ### Contact
