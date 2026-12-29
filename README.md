@@ -5,5 +5,9 @@
 - **[TimelyShopper App](https://github.com/NkulAIR/Timely-Shopper)**
 - **[Nkuliverse](https://github.com/NkulAIR/Nkuliverse)**: my design work and portfolio.
 
+
+### Now Building
+- **[...](https://github.com/NkulAIR/studios-broccoli)** A simple audio synthesizer which produces musical notes from C-D5 and 4 different waveforms
+
 ### Contact
 [Email](mailto:nkululekotshaka10@gmail.com) · [LinkedIn](https://linkedin.com/in/nkululeko-tshaka-040b71128)
