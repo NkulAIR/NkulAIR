@@ -6,7 +6,7 @@
 - **[Nkuliverse](https://github.com/NkulAIR/Nkuliverse)**: my design work and portfolio.
 
 
-### Now Building █▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░█▓▒░
+### Now Building **█▓▒░**
 - **[...](https://github.com/NkulAIR/studios-broccoli)** A simple audio synthesizer which produces musical notes from C-D5 and 4 different waveforms
 
 ### Contact
